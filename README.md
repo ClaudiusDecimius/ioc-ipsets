@@ -1,7 +1,7 @@
 # IOC IP Sets — FireHOL Mirror
 
 Sync automat din [iplists.firehol.org](https://iplists.firehol.org).
-**Ultima actualizare:** 2026-11-30 20:42 UTC
+**Ultima actualizare:** 2026-11-30 21:42 UTC
 
 ## Structură
 

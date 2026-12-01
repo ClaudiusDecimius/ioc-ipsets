@@ -1,8 +1,8 @@
 # Malshare SHA256 — Cumulative Feed
 
 Sync automat din [malshare.com](https://malshare.com).
-**Ultima actualizare:** 2026-11-30 08:15 UTC
-**Total hash-uri:** 844
+**Ultima actualizare:** 2026-12-01 08:16 UTC
+**Total hash-uri:** 846
 
 ## Fișier
 
